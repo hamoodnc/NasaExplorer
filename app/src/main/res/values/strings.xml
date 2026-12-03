@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NASA Explorer</string>
+    <string name="home">Home</string>
+    <string name="search_apod">Search APOD</string>
+    <string name="favourites">Favourites</string>
+    <string name="details">Image Details</string>
+    <string name="about">About</string>
+    <string name="help">Help</string>
+    <string name="open_navigation">Open navigation drawer</string>
+    <string name="close_navigation">Close navigation drawer</string>
+    <string name="version_format">Version %1$s</string>
+    <string name="nav_header_title">NASA Explorer</string>
+    <string name="nav_header_subtitle">Discover the universe, one day at a time</string>
+    <string name="hero_title">Astronomy Picture of the Day</string>
+    <string name="hero_body">Choose a date, explore NASA’s daily image, and keep your favourites available for later viewing.</string>
+    <string name="explore_now">Explore now</string>
+    <string name="date_hint">Date (YYYY-MM-DD)</string>
+    <string name="search">Search</string>
+    <string name="save_favourite">Save favourite</string>
+    <string name="invalid_date">Use the format YYYY-MM-DD</string>
+    <string name="loading_nasa">Loading from NASA…</string>
+    <string name="load_failed">Could not load image: %1$s</string>
+    <string name="video_not_supported">This date contains a video instead of an image. Please choose another date.</string>
+    <string name="image_not_available">NASA did not provide an image for this date. Please choose another date.</string>
+    <string name="saved_successfully">Saved to favourites</string>
+    <string name="already_saved">This date is already saved</string>
+    <string name="empty_favourites">No favourites yet. Search for a NASA image and save it here.</string>
+    <string name="open_hd_image">Open HD image</string>
+    <string name="delete">Delete</string>
+    <string name="delete_favourite">Delete favourite?</string>
+    <string name="delete_confirmation">This saved image will be removed from the device.</string>
+    <string name="deleted_successfully">Favourite deleted</string>
+    <string name="item_not_found">The saved item could not be found</string>
+    <string name="image_url_label">Image URL</string>
+    <string name="explanation_label">Explanation</string>
+    <string name="help_home">Use Explore now, the toolbar icons, or the navigation drawer to search NASA images and view favourites.</string>
+    <string name="help_search">Tap the date field to choose a date, then tap Search. When the image appears, tap Save favourite to store it on this device.</string>
+    <string name="help_favourites">Tap a saved entry to view its complete details. Saved entries remain available after restarting the application.</string>
+    <string name="help_details">Tap Open HD image to view the NASA page in your browser, or Delete to remove this favourite.</string>
+    <string name="about_message">NASA Explorer uses NASA’s public Astronomy Picture of the Day API. Created for the CST2335 final project.</string>
+</resources>

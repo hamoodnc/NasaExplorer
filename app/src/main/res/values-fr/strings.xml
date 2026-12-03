@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Explorateur NASA</string>
+    <string name="home">Accueil</string>
+    <string name="search_apod">Rechercher APOD</string>
+    <string name="favourites">Favoris</string>
+    <string name="details">Détails de l’image</string>
+    <string name="about">À propos</string>
+    <string name="help">Aide</string>
+    <string name="open_navigation">Ouvrir le menu de navigation</string>
+    <string name="close_navigation">Fermer le menu de navigation</string>
+    <string name="version_format">Version %1$s</string>
+    <string name="nav_header_title">Explorateur NASA</string>
+    <string name="nav_header_subtitle">Découvrez l’univers, un jour à la fois</string>
+    <string name="hero_title">Image astronomique du jour</string>
+    <string name="hero_body">Choisissez une date, découvrez l’image quotidienne de la NASA et conservez vos favoris.</string>
+    <string name="explore_now">Explorer maintenant</string>
+    <string name="date_hint">Date (AAAA-MM-JJ)</string>
+    <string name="search">Rechercher</string>
+    <string name="save_favourite">Enregistrer le favori</string>
+    <string name="invalid_date">Utilisez le format AAAA-MM-JJ</string>
+    <string name="loading_nasa">Chargement depuis la NASA…</string>
+    <string name="load_failed">Impossible de charger l’image : %1$s</string>
+    <string name="video_not_supported">Cette date contient une vidéo plutôt qu’une image. Choisissez une autre date.</string>
+    <string name="image_not_available">La NASA n’a fourni aucune image pour cette date. Choisissez une autre date.</string>
+    <string name="saved_successfully">Enregistré dans les favoris</string>
+    <string name="already_saved">Cette date est déjà enregistrée</string>
+    <string name="empty_favourites">Aucun favori. Recherchez une image de la NASA et enregistrez-la ici.</string>
+    <string name="open_hd_image">Ouvrir l’image HD</string>
+    <string name="delete">Supprimer</string>
+    <string name="delete_favourite">Supprimer le favori?</string>
+    <string name="delete_confirmation">Cette image enregistrée sera supprimée de l’appareil.</string>
+    <string name="deleted_successfully">Favori supprimé</string>
+    <string name="item_not_found">L’élément enregistré est introuvable</string>
+    <string name="image_url_label">URL de l’image</string>
+    <string name="explanation_label">Explication</string>
+    <string name="help_home">Utilisez Explorer maintenant, les icônes ou le menu pour rechercher des images et consulter vos favoris.</string>
+    <string name="help_search">Touchez le champ de date, puis Rechercher. Lorsque l’image apparaît, touchez Enregistrer le favori.</string>
+    <string name="help_favourites">Touchez une entrée pour afficher tous ses détails. Les favoris restent disponibles après le redémarrage.</string>
+    <string name="help_details">Touchez Ouvrir l’image HD pour utiliser le navigateur, ou Supprimer pour retirer ce favori.</string>
+    <string name="about_message">Explorateur NASA utilise l’API publique Image astronomique du jour de la NASA. Projet final CST2335.</string>
+</resources>
